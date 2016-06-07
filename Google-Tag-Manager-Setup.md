@@ -32,15 +32,6 @@ Below are the steps that will be carried out throughout this migration:
 1. Custom YouTube video tracking tag 
 1. Custom file download tracking tag 
 
-1. Google Tag Manager installation and initial setup 
-2. Google Analytics pageview tracking tag and migration 
-3. Google Analytics standard ecommerce tracking 
-4. Google Analytics event tracking 
-5. Custom scroll tracking tag 
-6. Custom outbound link tracking tag 
-7. Custom YouTube video tracking tag 
-8. Custom file download tracking tag 
-
 ## Google Tag Manager Installation and Initial Setup
  
 1. Alligator Storage need to setup a Google Tag Manager (GTM) account here https://tagmanager.google.com/?hl=en#/admin/accounts/create (you will need to have a Google Apps account)

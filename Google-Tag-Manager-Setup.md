@@ -47,7 +47,7 @@ on the website in the bottom left of the container code popup.
 9. Click on the three dots next to your account name, then click on “User
 Management”
 10. Click the red “New” button to add a new user to your account.
-11. In the “Email” field type “labs@zazzlemedia.co.uk”.
+11. In the “Email” field type “seo@gatheringapp.io”.
 12. Under the “Container Permissions” section you should see the name of your
 newly created container. Click on the dropdown and change the permissions to “View, Edit, Delete, and Publish”.
 

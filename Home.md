@@ -1,0 +1,1 @@
+Gathering's SEO guide - last updated on June 7th, by Francesca Tabor

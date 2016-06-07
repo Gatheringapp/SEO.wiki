@@ -7,25 +7,24 @@ Just like a content management system (CMS) is used to control the content on yo
 Google Tag Manager provides a web based interface to choose, edit, manage and debug tags as well as pick where you want them to trigger. Examples of triggers could be on some/all pages of your site or when someone clicks on a specific element of your site.
 
 ### Benefits of Google Tag Manager
-• There is no need to make changes to the source code of the site or it’s templates to add a JavaScript tag.
-• You can keep track of and organise tags to avoid duplication and mistakes.
-• There is built-in debugging, testing and preview tools to make sure the tags
-you are adding do not adversely affect the site.
-• You can use version control to keep track of changes and roll back changes if
-necessary.
-• There are multiple levels of permissions to view, edit and publish tags.
-How Does Google Tag Manager Work?
+* There is no need to make changes to the source code of the site or it’s templates to add a JavaScript tag.
+* You can keep track of and organise tags to avoid duplication and mistakes.
+* There is built-in debugging, testing and preview tools to make sure the tags you are adding do not adversely affect the site.
+* You can use version control to keep track of changes and roll back changes if necessary.
+* There are multiple levels of permissions to view, edit and publish tags.
+
+### How Does Google Tag Manager Work?
+
 There are two components to GTM:
-• A web based interface to manage tags.
-• A container script that is placed within your sites HTML that loads the tags
-you add in the web based interface.
+* A web based interface to manage tags.
+* A container script that is placed within your sites HTML that loads the tags you add in the web based interface.
 
 ### Migration & Implementation of Google Tag Manager Actions
 
 Below are the steps that will be carried out throughout this migration:
 1. Google Tag Manager installation and initial setup 
 2. Google Analytics pageview tracking tag and migration 
-Google Analytics standard ecommerce tracking 
+3. Google Analytics standard ecommerce tracking 
 4. Google Analytics event tracking 
 5. Custom scroll tracking tag 
 6. Custom outbound link tracking tag 

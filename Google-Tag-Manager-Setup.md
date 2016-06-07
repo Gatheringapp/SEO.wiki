@@ -22,6 +22,16 @@ There are two components to GTM:
 ### Migration & Implementation of Google Tag Manager Actions
 
 Below are the steps that will be carried out throughout this migration:
+
+1. Google Tag Manager installation and initial setup 
+1. Google Analytics pageview tracking tag and migration 
+1. Google Analytics standard ecommerce tracking 
+1. Google Analytics event tracking 
+1. Custom scroll tracking tag 
+1. Custom outbound link tracking tag 
+1. Custom YouTube video tracking tag 
+1. Custom file download tracking tag 
+
 1. Google Tag Manager installation and initial setup 
 2. Google Analytics pageview tracking tag and migration 
 3. Google Analytics standard ecommerce tracking 

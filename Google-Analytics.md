@@ -1,6 +1,8 @@
-## Custom Reports
+# Google Analytics Custom Reports
 
-### Hour of Day Report
+
+##Hour of Day Report
+
 
 ![New Report](https://www.hallaminternet.com/assets/add-custom-report.jpg)
 
@@ -8,7 +10,9 @@
 
 ![Graph](https://www.hallaminternet.com/assets/sessions-per-hour.jpg)
 
-### Day of Week Report
+
+## Day of Week Report
+
 
 ![New Report](https://www.hallaminternet.com/assets/add-custom-report.jpg)
 
